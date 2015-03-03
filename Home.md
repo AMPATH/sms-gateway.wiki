@@ -1,4 +1,4 @@
 Welcome to the sms-gateway wiki!
 
 
-[[API Specification|api-spec]]
+[[API Specification|API-Specification]]
