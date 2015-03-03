@@ -30,7 +30,7 @@
 		"name": "Bob Smith",
 		"id": "121313"
 	},
-	"recipients": ["055 0840 7317","0934 861 9007","(0151) 545 1812","0800 633 9765","070 0603 3429","(01650) 219270","(0113) 797 9273","0800 651505","0500 245978","0800 420 6252"],
+	"recipients": ["055 0840 7317","0934 861 9007","(0151) 545 1812"],
 	"message": "This is from new sms-gateway"
 }
 ```
@@ -38,31 +38,20 @@
 ##### Output
 
 ```json
-Status: 200 OK
 {
- "messages": [
- {
-    "id": "12345ABC",
-   "status": "sending",
-   "phonenumber": "055 0840 7317",
+ "message": {
+   "id": "12345ABC",
    "sender": {
      "name": "Bob Smith",
-    "id": "121313"
+     "id": "121313"
    },
-   "message": "This is from new sms-gateway"
- },
-  {
-   "id": "12345ABD",
-   "status": "sending",
-   "phonenumber": "0934 861 9007",
-   "sender": {
-     "name": "Bob Smith",
-    "id": "121313"
-   },
-   "message": "This is from new sms-gateway"
- },
- ... rest of the phonenumbers
- ]
+   "message": "This is from new sms-gateway",
+    "messageStatus":[
+      {"phonenumber": "055 0840 7317" ,"status": "sending" },
+      {"phonenumber": "0934 861 9007" ,"status": "sending" },
+      {"phonenumber": "(0151) 545 1812" ,"status": "sending" }
+    ]
+  }
 }
 ```
 
