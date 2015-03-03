@@ -65,18 +65,24 @@ _ _ _
 
 ```json
 {
+ "message": {
    "id": "12345ABC",
-   "status": "received",
    "sender": {
      "name": "Bob Smith",
-     "id": "12345-5"
+     "id": "121313"
    },
-   "message": "Hello world. This is Bob."
+   "message": "This is from new sms-gateway",
+    "messageStatus":[
+      {"phonenumber": "055 0840 7317" ,"status": "sent" },
+      {"phonenumber": "0934 861 9007" ,"status": "received" },
+      {"phonenumber": "(0151) 545 1812" ,"status": "failed" }
+    ]
+  }
 }
 ```
 ```Status : sending | sent | received | failed ``` 
 
-> NOTE: received or failed status will be available only if the SMS gateway provider returns this information to us.
+> NOTE: received or failed status will be available only if the SMS gateway provider returns this information.
 
 
 
