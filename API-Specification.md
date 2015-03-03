@@ -5,6 +5,16 @@
 > 
 > Incase of admin api URLS we need to send the username and password of admin user
 
+##### Table of Contents  
+* [For Applications](#for-applications) 
+    * [Send SMS](#send-sms)
+    * [Get SMS Status](#get-sms-status)
+* [For Admin](#for-admin)  
+    * [Register a new application](#register-a-new-application)
+    * [Get Application Information](#get-application-information)
+    * [Disable application](#disable-application)
+    * [Enable/Reenable application](#enable/Reenable-application)
+    * [Change the sms limit of the application](#change-the-sms-limit-of-the-application)
 
 - - -
 
