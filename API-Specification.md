@@ -1,4 +1,4 @@
-# SMS Gateway Api Documentation
+## SMS Gateway Api Documentation
 
 
 > Note:  All Requests are using http basic authentication Need to send app ID and secret Token as username and password. 
