@@ -50,7 +50,6 @@
 
 ```json
 {
- "message": {
    "id": "12345ABC",
    "sender": {
      "name": "Bob Smith",
@@ -62,7 +61,6 @@
       {"phonenumber": "0934 861 9007" ,"status": "sending" },
       {"phonenumber": "(0151) 545 1812" ,"status": "sending" }
     ]
-  }
 }
 ```
 
