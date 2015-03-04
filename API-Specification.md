@@ -145,6 +145,8 @@ _ _ _
 
 ##### Output
 
+Response Code:  ```201```
+
 ```json
 {
  "name": "NewApp",
