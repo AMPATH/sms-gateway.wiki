@@ -9,7 +9,8 @@
 * [For Applications](#for-applications) 
     * [Send SMS](#send-sms)
     * [Get SMS Status](#get-sms-status)
-* [For Admin](#for-admin)  
+* [For Admin](#for-admin) 
+    * [Get all applications](#get-all-applications)
     * [Register a new application](#register-a-new-application)
     * [Get Application Information](#get-application-information)
     * [Disable application](#disable-application)
@@ -106,7 +107,7 @@ _ _ _
 
 ##### Output
 
-```json
+```js
 {
  "applications":[
    {
