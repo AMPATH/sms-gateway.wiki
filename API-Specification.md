@@ -100,6 +100,30 @@ _ _ _
 
 ## For Admin
 
+### Get all applications
+
+```GET /admin/application``` - For getting all applications details
+
+##### Output
+
+```json
+{
+ "applications":[
+   {
+     "name": "NewApp",
+     "secretKey": "should be a good password",
+     "active": true,
+     "send": {
+       "limit": 200000,
+       "count": 0,
+       "reset": 1372700873
+     }
+   },
+  /*....rest of the applications ..*/
+ ]
+}
+```
+
 ### Register a new application
 
 ```POST /admin/application``` - For creating new application for the SMS gateway
