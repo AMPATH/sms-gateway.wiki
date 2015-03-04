@@ -108,8 +108,7 @@ _ _ _
 ##### Output
 
 ```js
-{
- "applications":[
+[
    {
      "name": "NewApp",
      "secretKey": "should be a good password",
@@ -122,7 +121,6 @@ _ _ _
    },
   /*....rest of the applications ..*/
  ]
-}
 ```
 
 ### Register a new application
@@ -150,7 +148,6 @@ Response Code:  ```201```
 ```json
 {
  "name": "NewApp",
- "secretKey": "should be a good password",
  "active": true,
  "send": {
    "limit": 200000,
@@ -171,7 +168,6 @@ Response Code:  ```201```
 {
  "name": "NewApp",
  "active": true,
- "secretKey": "should be a good password",
  "send": {
    "limit": 200000,
    "count": 100,
@@ -189,7 +185,6 @@ Response Code:  ```201```
 {
  "name": "NewApp",
  "active": false,
- "secretKey": "should be a good password",
  "send": {
    "limit": 200000,
    "count": 100,
@@ -207,7 +202,6 @@ Response Code:  ```201```
 {
  "name": "NewApp",
  "active": true,
- "secretKey": "should be a good password",
  "send": {
    "limit": 200000,
    "count": 100,
@@ -237,7 +231,6 @@ Response Code:  ```201```
 {
  "name": "NewApp",
  "active": true,
- "secretKey": "should be a good password",
  "send": {
    "limit": 200100,
    "count": 100,
