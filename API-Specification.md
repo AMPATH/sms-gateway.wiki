@@ -16,6 +16,7 @@
     * [Disable application](#disable-application)
     * [Enable/Reenable application](#enable/Reenable-application)
     * [Change the sms limit of the application](#change-the-sms-limit-of-the-application)
+    * [Change admin password](#change-admin-password)[change-admin-password](https://github.com/AMPATH/sms-gateway/wiki/API-Specification#change-admin-password)
 
 - - -
 
